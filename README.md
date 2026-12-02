@@ -18,4 +18,4 @@ I like breaking things in authorized labs and then making them harder to break.
 - **[cub3D](https://github.com/ikorkut/Cub3d)** — raycasting 3D engine in C with MiniLibX
 - **[Minishell](https://github.com/ikorkut/Minishell)** — a Bash-like shell in C (processes, pipes, signals)
 
-📫 [HackerOne](https://hackerone.com/oneforge_idil) · [Freelancer](https://www.freelancer.com/u/idilkorkut)
+
