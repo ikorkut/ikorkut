@@ -5,7 +5,6 @@ I like breaking things in authorized labs and then making them harder to break.
 
 - 🎓 Computer Engineering graduate · 42 Istanbul alumna
 - 🛡️ Hands-on: authorized pentests, red team / blue team exercises, Linux hardening, Grafana monitoring
-- 🐞 Bug bounty on HackerOne as part of team **OneForge**
 - 💼 Open to junior SOC, purple team, pentest and backend roles
 
 ### Toolbox
